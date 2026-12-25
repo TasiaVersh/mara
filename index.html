@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>МАРА — TASIA VERSH</title>
+<link rel="stylesheet" href="style.css">
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<linearGradient id="foil" x2="0" y2="1"><stop stop-color="#fff5da"/><stop offset=".42" stop-color="#e2d7bc"/><stop offset=".71" stop-color="#fff3d4"/><stop offset="1" stop-color="#baa687"/></linearGradient>
+<path id="a" d="M0 155 Q17 154 25 134 L78 5 Q81 3 82 0 L139 139 Q145 154 161 155 V157 H94 V155 Q120 154 112 135 L99 103 Q68 97 41 106 L29 136 Q22 154 47 155 V157 H0ZM43 101 Q67 93 97 98 L70 34Z" fill-rule="evenodd"/>
+<g id="vine" fill="none" stroke="currentColor">
+<path stroke-width="1.5" d="M168 151C111 142 154 37 85 43C45 47 51 98 88 88C110 82 90 55 78 71M117 57Q91 22 45 38T3 33M121 64Q113 29 81 19T58 2M125 95Q118 135 71 125T21 145M69 125Q33 115 24 93T6 81"/>
+<path d="M151 148C103 119 141 35 74 49Q49 59 59 88T48 117M106 42Q85 31 56 41T24 44M99 35Q82 27 68 31T37 22M84 26Q71 27 62 13M104 34Q90 9 111 4M117 112C92 139 63 102 39 134M127 106Q113 140 77 132T40 151M94 133Q71 133 63 156M55 120Q28 114 33 86T15 54M27 109Q10 95 3 106M39 104Q55 94 44 69Q35 53 53 48M84 88Q59 99 81 110T108 108M78 42Q57 44 54 62"/>
+<path fill="currentColor" d="M47 36Q21 39 11 22Q29 36 47 36M39 107Q33 76 17 67Q34 86 39 107M96 124Q66 130 60 113Q76 123 96 124M84 20Q61 10 92 0Q77 12 84 20M111 118Q117 91 102 88Q114 98 111 118M65 31Q43 30 33 13Q52 32 65 31"/>
+<circle cx="78" cy="71" r="2"/><circle cx="3" cy="106" r="1.5"/><circle cx="63" cy="156" r="1.5"/>
+</g>
+<g id="wing" fill="none" stroke="currentColor" stroke-linejoin="round">
+<path d="M0 0Q-24 -23 -57 -22Q-45 -16 -39 1Q-34 9 -21 5Q-39 14 -29 23Q-18 25 -21 34Q-3 25 0 0ZM-54 -21Q-23 -15 0 2Q-22 -8 -40 0M-21 5L0 2Q-24 13 -21 33M-31 19Q-20 11 -7 7M-2 -3Q-7 -21 -19 -25M-1 -5Q-6 -23 -12 -30"/>
+<path fill="currentColor" d="M-50 -19Q-32 -11 -34 -3L-30 -6L-25 -5Q-37 -16 -50 -19M-28 15Q-22 8 -14 9Q-19 6 -28 15M0 -7Q-6 -4 0 25Z"/>
+<circle cx="-24" cy="-1" r="2.7"/><circle cx="-17" cy="17" r="2"/>
+</g>
+<symbol id="moth" viewBox="-61 -34 122 73"><use href="#wing"/><use href="#wing" transform="scale(-1 1)"/></symbol>
+</defs></svg>
+<header>
+<a href="#cover" class="brand">TASIA VERSH</a>
+<div class="lang"><button lang="ru">RU</button> / <button lang="en">EN</button></div>
+<button id="menu" aria-haspopup="dialog"><span data-en="Contents">Оглавление</span><i></i></button>
+</header>
+<div id="progress" role="scrollbar" tabindex="0" aria-controls="book" aria-orientation="vertical" aria-valuenow="0" aria-label="Прокрутка гримуара" data-label="Scroll the grimoire">
+<svg viewBox="-16 -32 32 64" aria-hidden="true" fill="#141911" stroke="currentColor">
+<path d="M0-30 Q2-16 10-5 Q13 0 10 5 Q2 16 0 30 Q-2 16-10 5 Q-13 0-10-5 Q-2-16 0-30Z"/>
+<path d="M0-19 Q1-9 7 0 Q1 9 0 19 Q-1 9-7 0 Q-1-9 0-19Z"/>
+<path d="M0-6L3 0L0 6L-3 0Z" fill="currentColor"/>
+<circle cy="-29" r="1.5"/><circle cy="29" r="1.5"/>
+</svg></div>
+<dialog id="toc"><button class="close" data-en="Close ×">Закрыть ×</button><nav></nav></dialog>
+<dialog id="viewer"><button class="close" data-en="Close ×">Закрыть ×</button><img alt=""></dialog>
+<main id="book">
+<section id="cover">
+<img class="wood" src="28.webp" alt="" fetchpriority="high">
+<div class="frame"></div>
+<div class="center">
+<svg class="seal" aria-hidden="true"><use href="#moth"/></svg>
+
+<h1 aria-label="МАРА">
+<svg viewBox="0 0 921 200" aria-hidden="true">
+<g transform="translate(0 20)" fill="url(#foil)">
+<use href="#vine"/><use href="#vine" transform="translate(921) scale(-1 1)"/>
+<path d="M126 5H177L237 123L291 5H337V7Q311 7 314 27L324 134Q326 155 346 155V157H275V155Q301 155 298 136L287 25L227 161H225L158 30L150 133Q148 155 174 155V157H121V155Q143 155 144 133L153 24Q154 8 126 7Z"/>
+<use href="#a" x="337"/>
+<path fill-rule="evenodd" d="M495 5H566C651 5 644 107 546 92V136Q546 155 573 155V157H495V155Q520 155 520 136V25Q520 7 495 7ZM546 88C619 102 614 -4 546 10Z"/>
+<path class="leg" d="M560 91L585 89C614 111 608 153 655 164Q611 171 589 136Z"/>
+<use href="#a" x="601"/>
+</g></svg></h1>
+<p data-en="The Book of Inhuman Beauty.">Книга нечеловеческой красоты.</p>
+<a class="enter" href="#prologue"><svg viewBox="0 0 28 20" fill="none" stroke="currentColor"><path d="M14 5Q9 1 2 2V16Q9 15 14 19Q19 15 26 16V2Q19 1 14 5V19M5 0Q10 0 14 3Q18 0 23 0"/></svg><span data-en="Open the grimoire">Открыть гримуар</span></a>
+</div>
+<div class="quote" data-en="Beauty need not be human.">Красота не обязана быть человеческой.</div>
+</section>
+</main>
+<script src="book.js"></script>
+</body></html>
+
+
